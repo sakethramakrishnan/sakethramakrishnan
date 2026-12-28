@@ -14,7 +14,7 @@ BS/MD student at Virginia Commonwealth University · Bioinformatics and Spanish
 
 ### Genome foundation models
 - **Codon-Pair Encoding (CPE):** a faster, more accurate and biologically meaningful way to tokenize genetic sequences for genome-scale language models.
-- **[GeneNN](https://github.com/sakethramakrishnan/GeneNN):** turns genetic sequences into graphs so training can be distributed and run in parallel.
+- **GeneNN:** turns genetic sequences into graphs so training can be distributed and run in parallel.
 - **Nucleotide to pixel:** sequences as images, analyzed with Vision Transformers.
 - **MethylFormer:** methylation site prediction for cancer epigenetics.
 - **Simulated evolution:** predicts beneficial mutations to cut down the rounds of experiments needed.
