@@ -6,7 +6,7 @@ BS/MD student at Virginia Commonwealth University · Bioinformatics and Spanish
 - 🧬 Building a liver foundation model from single-cell and single-nucleus RNA-seq at the VCU Stravitz-Sanyal Institute
 - 🔬 Researching AI for genomics and proteomics at Argonne National Laboratory
 - 🏥 500+ hours of clinical experience in pediatric, cardiac and international hospital settings
-- 🚀 Building [LedgerLeaf](https://ledgerleaf.com), a privacy-first personal finance workspace
+- 🚀 Building [LedgerLeaf](https://theledgerleaf.com), a privacy-first personal finance workspace
 
 ---
 
